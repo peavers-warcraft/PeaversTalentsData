@@ -5,8 +5,8 @@ addonTable.ParsesMythicRaidDB = addonTable.ParsesMythicRaidDB or {}
 -- Every build here is a loadout somebody actually ran, at Mythic.
 
 local talentData = {
-	updated = "2026-12-03 02:20:41",
-	gameBuild = "12.1.7.71238",
+	updated = "2026-12-04 02:20:38",
+	gameBuild = "12.1.7.71263",
 	partition = "12.1",
 
 	[1] = {
