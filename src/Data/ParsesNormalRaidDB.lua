@@ -5,8 +5,8 @@ addonTable.ParsesNormalRaidDB = addonTable.ParsesNormalRaidDB or {}
 -- Every build here is a loadout somebody actually ran, at Normal.
 
 local talentData = {
-	updated = "2026-12-03 02:11:17",
-	gameBuild = "12.1.7.71238",
+	updated = "2026-12-04 02:11:22",
+	gameBuild = "12.1.7.71263",
 	partition = "12.1",
 
 	[1] = {
