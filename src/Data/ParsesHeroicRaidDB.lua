@@ -5,7 +5,7 @@ addonTable.ParsesHeroicRaidDB = addonTable.ParsesHeroicRaidDB or {}
 -- Every build here is a loadout somebody actually ran, at Heroic.
 
 local talentData = {
-	updated = "2026-12-04 02:15:48",
+	updated = "2026-12-05 02:16:02",
 	gameBuild = "12.1.7.71263",
 	partition = "12.1",
 
