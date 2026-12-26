@@ -5,7 +5,7 @@ addonTable.ParsesLfrRaidDB = addonTable.ParsesLfrRaidDB or {}
 -- Every build here is a loadout somebody actually ran, at LFR.
 
 local talentData = {
-	updated = "2026-12-25 02:05:42",
+	updated = "2026-12-26 02:05:45",
 	gameBuild = "12.1.7.71586",
 	partition = "12.1",
 
